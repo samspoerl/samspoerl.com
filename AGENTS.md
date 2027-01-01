@@ -186,6 +186,8 @@ Use **Conventional Commits** (<https://www.conventionalcommits.org>) for all com
 
 **PR titles** — same format as a commit subject: `<type>(<scope>): <description>`
 
+**PR descriptions** — start with a link to the branch's Vercel preview deployment: `[Preview](https://<branch-url>)`. Use the branch URL, which always serves the latest push, not a single deployment's URL. Copy it from Vercel (its comment on the PR, or the deployment's domains) instead of guessing it, because Vercel shortens long names. If the link isn't available until the PR is open, add it right after.
+
 **PR descriptions, issues, and comments** — never hard-wrap. One paragraph or bullet is one line, however long.
 
 - GitHub soft-wraps prose to the reader's width, so a hard wrap doesn't change what renders — it only breaks the source a human reads and edits, and re-flows into a ragged mess the moment a sentence is changed.
